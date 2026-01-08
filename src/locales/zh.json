@@ -1,0 +1,67 @@
+{
+  "header": {
+    "logout": "退出登录",
+    "search_placeholder": "搜索",
+    "theme_light": "浅色模式",
+    "theme_dark": "深色模式",
+    "theme_system": "跟随系统",
+    "language": "语言"
+  },
+  "login": {
+    "title": "登录",
+    "username_placeholder": "用户名",
+    "password_placeholder": "密码",
+    "go_register": "去注册",
+    "login_btn": "登录",
+    "security_check": "请完成安全验证",
+    "username_required": "请输入用户名",
+    "password_required": "请输入密码"
+  },
+  "register": {
+    "title": "注册",
+    "username_placeholder": "用户名",
+    "password_placeholder": "密码",
+    "confirm_password_placeholder": "确认密码",
+    "go_login": "去登录",
+    "register_btn": "立即注册",
+    "confirm_password_required": "请确认密码"
+  },
+  "pins": {
+    "loading": "加载中...",
+    "ask_gpt": "询问 GPT"
+  },
+  "source_title": "数据来源于 Pexels",
+  "category": {
+    "all": "全部",
+    "web_app_icon": "UI/UX",
+    "design": "平面",
+    "illustration": "插画/漫画",
+    "photography": "摄影",
+    "games": "游戏",
+    "anime": "动漫",
+    "industrial_design": "工业设计",
+    "architecture": "建筑设计",
+    "art": "人文艺术",
+    "home": "家居/家装",
+    "apparel": "服饰",
+    "men": "男士",
+    "modeling_hair": "发型/造型",
+    "diy_crafts": "手工/DIY",
+    "food_drink": "美食",
+    "travel_places": "旅行/景点",
+    "wedding_events": "婚礼/活动",
+    "kids": "儿童",
+    "pets": "宠物",
+    "quotes": "语录",
+    "people": "人物",
+    "beauty": "美妆",
+    "desire": "情感/心愿",
+    "geek": "极客/科技",
+    "data_presentation": "数据展示",
+    "cars_motorcycles": "汽车/摩托",
+    "film_music_books": "影视/音乐/书籍",
+    "tips": "技巧/贴士",
+    "education": "教育",
+    "sports": "运动"
+  }
+}

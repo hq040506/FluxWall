@@ -1,0 +1,67 @@
+{
+  "header": {
+    "logout": "Logout",
+    "search_placeholder": "Search",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "theme_system": "Follow System",
+    "language": "Language"
+  },
+  "login": {
+    "title": "Login",
+    "username_placeholder": "Username",
+    "password_placeholder": "Password",
+    "go_register": "Go Register",
+    "login_btn": "Login",
+    "security_check": "Please complete security check",
+    "username_required": "Username is required",
+    "password_required": "Password is required"
+  },
+  "register": {
+    "title": "Register",
+    "username_placeholder": "Username",
+    "password_placeholder": "Password",
+    "confirm_password_placeholder": "Confirm Password",
+    "go_login": "Go Login",
+    "register_btn": "Register Now",
+    "confirm_password_required": "Confirm Password is required"
+  },
+  "pins": {
+    "loading": "loading...",
+    "ask_gpt": "Ask GPT"
+  },
+  "source_title": "Data comes from pexels",
+  "category": {
+    "all": "All",
+    "web_app_icon": "UI/UX",
+    "design": "Design",
+    "illustration": "Illustration",
+    "photography": "Photography",
+    "games": "Games",
+    "anime": "Anime",
+    "industrial_design": "Industrial Design",
+    "architecture": "Architecture",
+    "art": "Art",
+    "home": "Home",
+    "apparel": "Apparel",
+    "men": "Men",
+    "modeling_hair": "Modeling Hair",
+    "diy_crafts": "DIY Crafts",
+    "food_drink": "Food & Drink",
+    "travel_places": "Travel & Places",
+    "wedding_events": "Wedding & Events",
+    "kids": "Kids",
+    "pets": "Pets",
+    "quotes": "Quotes",
+    "people": "People",
+    "beauty": "Beauty",
+    "desire": "Desire",
+    "geek": "Geek",
+    "data_presentation": "Data Presentation",
+    "cars_motorcycles": "Cars & Motorcycles",
+    "film_music_books": "Film, Music & Books",
+    "tips": "Tips",
+    "education": "Education",
+    "sports": "Sports"
+  }
+}
